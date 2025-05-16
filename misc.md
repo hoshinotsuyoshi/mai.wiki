@@ -7,6 +7,8 @@ misc
 usage(dsl):
 
 ```ruby
+# ~/.config/mai/tasks/summarize_article/main.rb
+
 Class.new(Mai) do
   # Defines the prompt sent to the Gemini API.
   # 'input' contains the text read from stdin.
