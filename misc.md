@@ -2,6 +2,9 @@ misc
 
 ## tsuyomi
 
+### mruby
+
+- It's fun!
 - portable!
 - linux or macOS
     - almost one binary
@@ -16,6 +19,7 @@ misc
    - I call `curl` !
 - no RegExp
    - community library is too old. 
+- no Dir.glob
 - <del>no `JSON` </del>
 - <del>no `ENV` </del>
 - <del>no `Tempfile` </del>
