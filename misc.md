@@ -12,8 +12,10 @@ misc
 ### mruby
 
 - no HTTP(S) client
+   - community library is too old. 
    - I call `curl` !
 - no RegExp
+   - community library is too old. 
 - <del>no `JSON` </del>
 - <del>no `ENV` </del>
 - <del>no `Tempfile` </del>
