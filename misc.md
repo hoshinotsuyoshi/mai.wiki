@@ -39,6 +39,7 @@ usage(calling):
 
 ```console
 #!/bin/bash -euo pipefail
+
 mai run task1 --no-stdin | \
   mai run task2 | \
   jq -r .main
